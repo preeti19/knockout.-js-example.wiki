@@ -1,6 +1,3 @@
-Welcome to the knockout.-js-example wiki!
-
-
-knockoutj.js is a libary
+Knockout js (shortly called KO) is a very popular JavaScript library 
 
 #Introduction:
